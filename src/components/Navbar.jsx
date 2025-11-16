@@ -25,7 +25,7 @@ export function Navbar() {
         position="fixed"
         sx={{ width: `calc(100% - ${drawerWidth}px)`, ml: `${drawerWidth}px` }}
       >
-        <Toolbar>
+        <Toolbar className='header'>
           <Typography variant="h6" noWrap component="div">
             Permanent drawer
           </Typography>
@@ -45,7 +45,7 @@ export function Navbar() {
       >
         <Toolbar />
         <Divider />
-        <List>
+        <List className='lista'>
           {['Inbox', 'Starred', 'Send email', 'Drafts'].map((text, index) => (
             <ListItem key={text} disablePadding>
               <ListItemButton>
@@ -58,7 +58,7 @@ export function Navbar() {
           ))}
         </List>
         <Divider />
-        <List>
+        <List className='lista2'>
           {['All mail', 'Trash', 'Spam'].map((text, index) => (
             <ListItem key={text} disablePadding>
               <ListItemButton>
