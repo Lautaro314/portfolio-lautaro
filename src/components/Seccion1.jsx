@@ -9,10 +9,10 @@ export function Seccion1 () {
                 <img className="lautaro" src={lautaro} alt="" />
             </article>
             <article className="article1">
-                <h2>HOLAAA!!!</h2> 
-                <h2>SOY LAUTARO</h2>
+                <h2>Hello!</h2> 
+                <h2>I'm Lautaro Frioni</h2>
                 <h3>FRONTEND DEVELOPER</h3>
-                <button className= "boton" type="button">DESCARGAR CV</button>
+                <button type="submit" className="btn btn-primary className">Dawnload CV</button>
             </article>
         </div>
         <Seccion2/>

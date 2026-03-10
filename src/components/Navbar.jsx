@@ -8,8 +8,7 @@ export function Navbar () {
         <>
             <header>
                 <div className="header">
-                    <img src={logo} alt="" />
-                    <h1>PORTFOLIO LAUTARO</h1>
+                    <h1>LAUTARO FRIONI</h1>
                     <nav>
                         <NavLink to="/aboutMe">About me</NavLink>
                         <NavLink to="/experience">Experience</NavLink>
