@@ -1,4 +1,3 @@
-import logo from"../assets/logoLautaro.png";
 import {NavLink } from "react-router-dom";
 import {Seccion1} from "./Seccion1";
 
