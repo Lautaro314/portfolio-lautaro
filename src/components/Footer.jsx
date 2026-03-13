@@ -35,12 +35,12 @@ export function Footer () {
         <>
         <Toaster/>
             <footer>
-                <form onSubmit={handleSubmit}>
+                <form style={{background:'#6DBCE9'}} onSubmit={handleSubmit}>
                     <h2>CONTACT ME</h2>
                     <div className="mb-3">
                         <label htmlFor="exampleInputEmail1" className="form-label"></label>
                         <input type="text" value={firstName} onChange={e => setFirstName(e.target.value)} className="form-control" id="name" aria-describedby="nameHelp" placeholder="Name" style={{width: '97%'}}></input>
-                        <div id="emailHelp" className="form-text">We keep in touch</div>
+                        <div style={{color:'white'}} id="emailHelp"  className="form-text">We keep in touch</div>
                     </div>
                     <div className="mb-3">
                         <label htmlFor="exampleInputPassword1" className="form-label"></label>
@@ -50,7 +50,7 @@ export function Footer () {
                         <label htmlFor="exampleInputText" className="form-laber"></label>
                         <textarea value={text} onChange={e => setText(e.target.value)} className="form-control" id="exampleInputText" aria-describedby="textHelp" placeholder="Write" style={{width:'97%', height:'120px' , resize: 'vertical' , overflow: 'auto'}}></textarea>
                     </div>
-                    <button type="submit" style={{background:'white' , color:'black' , textAlign:'center'}} className="btn btn-primary">Send</button>
+                    <button type="submit" style={{background:'white' , color:'black' , marginLeft:'40%' , marginTop:'5%'}} className="btn btn-primary">Send</button>
             </form>
         </footer>
         </>

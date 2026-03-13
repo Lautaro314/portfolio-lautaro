@@ -39,7 +39,7 @@ ul {
   list-style: none;
 }
 
-a{
+header a{
   display: flex;
   flex-direction: row;
   justify-content: space-between;
@@ -189,12 +189,13 @@ a{
   justify-content: space-around;
   margin-top: 3%;
 }
-
+/*
 .botonProject {
   text-align: center;
   color: white;
   font-weight: bold;
 }
+*/
 
 
 .seccion5 {
@@ -257,7 +258,7 @@ form {
   padding: 2%;
   border-radius: 7%;
   margin-top: 8%;
-  margin-left: 32%;
+  margin-left: 36%;
   font-weight: bold;
 }
 
