@@ -5,18 +5,18 @@ export function Navbar () {
 
     return (
         <>
-            <header>
-                <div className="header">
-                    <h1>LAUTARO FRIONI</h1>
-                    <nav>
-                        <NavLink to="/aboutMe">About me</NavLink>
-                        <NavLink to="/experience">Experience</NavLink>
-                        <NavLink to="/skills">Skills</NavLink>
-                        <NavLink to="/projects">Projects</NavLink>
-                        <NavLink to="/certificates">Certificates</NavLink>
-                        <NavLink to="/contact">Contact me</NavLink>
-                    </nav>
-                </div>
+            <header className="header">
+                <h1 className="text-gradient">LAUTARO FRIONI</h1>
+                <nav>
+                    <ul>
+                        <li><NavLink to="/aboutMe">About me</NavLink></li>
+                        <li><NavLink to="/experience">Experience</NavLink></li>
+                        <li><NavLink to="/skills">Skills</NavLink></li>
+                        <li><NavLink to="/projects">Projects</NavLink></li>
+                        <li><NavLink to="/certificates">Certificates</NavLink></li>
+                        <li><NavLink to="/contact">Contact me</NavLink></li>
+                    </ul>
+                </nav>
             </header>
             <Seccion1/>
         </>

@@ -7,16 +7,14 @@ import {Footer} from './Footer'
 export function Seccion6 () {
     return (
         <>
-        <div className="certificates">
-            <h2>CERTIFICATES</h2>
-            <div className="certificates1">
-                <img src= {certificado1} alt="" />
-                <img src= {certificado2} alt="" />
-                <img src= {certificado3} alt="" />
+        <div className="section-container certificates-section">
+            <h2 className="section-title">CERTIFICATES</h2>
+            <div className="certificates-grid">
+                <img src={certificado1} alt="Certificado Desarrollo Web CoderHouse" />
+                <img src={certificado2} alt="Certificado JavaScript CoderHouse" />
+                <img src={certificado3} alt="Certificado React" />
+                <img src={certificado4} alt="Certificado Backend CoderHouse" />
             </div>
-        </div>
-        <div style={{display:'flex' , flexDirection:'row'}} className='certificate2'>
-            <img style={{width:'33%' , height:'auto' , marginLeft:'3%'}} src={certificado4} alt="" />
         </div>
         <Footer/>
         </>
