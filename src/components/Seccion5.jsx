@@ -2,7 +2,7 @@ import proyecto1 from '../assets/proyecto1.png';
 import proyecto2 from '../assets/claseJavascript.png'
 import proyecto3 from '../assets/horseTrust.png'
 import proyecto4 from '../assets/gym.png'
-import proyecto5 from '../assets/cmsHome.png'
+import proyecto5 from '../assets/cmsHOME.png'
 import proyecto6 from '../assets/coffeShop.png'
 import { Seccion6 } from './Seccion6';
 
