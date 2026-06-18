@@ -4,7 +4,7 @@ import {Seccion4} from "./Seccion4"
 export function Seccion3 () {
     return (
         <>
-        <div className="section-container skills-section">
+        <div className="section-container skills-section" id="skills">
             <h2 className="section-title">SKILLS</h2>
             <div className="skills-grid">
                 <div className="skill-item glass-panel">

@@ -3,7 +3,7 @@ import {Seccion5} from './Seccion5'
 export function Seccion4 () {
     return (
         <>
-        <div className="section-container">
+        <div className="section-container" id="experience">
             <div className="about-section glass-panel">
                 <h2 className="section-title">EXPERIENCES</h2>
                 <p>Actualmente he finalizado mi formación en Desarrollo Frontend,

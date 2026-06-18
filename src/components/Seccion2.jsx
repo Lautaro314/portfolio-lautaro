@@ -4,7 +4,7 @@ export function Seccion2 () {
 
     return(
         <>
-        <div className="section-container">
+        <div className="section-container" id="aboutMe">
             <div className="about-section glass-panel">
                 <h2 className="section-title">ABOUT ME</h2>
                 <p>Soy una persona apasionado por el desarrollo web y la funcionalidad de la misma, 

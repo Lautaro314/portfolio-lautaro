@@ -3,12 +3,13 @@ import proyecto2 from '../assets/claseJavascript.png'
 import proyecto3 from '../assets/horseTrust.png'
 import proyecto4 from '../assets/gym.png'
 import proyecto5 from '../assets/cmsHome.png'
+import proyecto6 from '../assets/coffeShop.png'
 import { Seccion6 } from './Seccion6';
 
 export function Seccion5() {
     return (
         <>
-            <div className="section-container">
+            <div className="section-container" id="projects">
                 <h2 className="section-title text-gradient">PROJECTS</h2>
                 <div className="projects-grid">
                     
@@ -81,6 +82,21 @@ export function Seccion5() {
                             <div className="project-actions">
                                 <a href="https://s03-26-equipo08-web-app-cms.vercel.app/home" className="btn btn-primary" target="_blank" rel="noopener noreferrer">Visit</a>
                                 <a href="https://github.com/Lautaro314/testimonial-cms-project" target="_blank" rel="noopener noreferrer">
+                                    <img className="github-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" />
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    {/* Project 6 */}
+                    <div className="project-card">
+                        <img src={proyecto6} className="card-img-top" alt="Coffe Shop" />
+                        <div className="project-card-body">
+                            <h5 className="project-card-title">Coffe Shop</h5>
+                            <p className="project-card-text">A Coffe Shop website developed with React, JavaScript, and CSS, where a user can browse the menu, view details, and place orders.</p>
+                            <div className="project-actions">
+                                <a href="https://shopcoffeplace.netlify.app/" className="btn btn-primary" target="_blank" rel="noopener noreferrer">Visit</a>
+                                <a href="https://github.com/Lautaro314/coffeShop" target="_blank" rel="noopener noreferrer">
                                     <img className="github-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" />
                                 </a>
                             </div>

@@ -34,7 +34,7 @@ export function Footer () {
     return (
         <>
         <Toaster/>
-            <footer className="section-container">
+            <footer className="section-container" id="contact">
                 <form className="glass-panel footer-form" onSubmit={handleSubmit}>
                     <h2 className="text-gradient section-title" style={{marginBottom: "2rem"}}>CONTACT ME</h2>
                     <div className="mb-4">
