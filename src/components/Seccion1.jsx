@@ -4,15 +4,15 @@ import Seccion2 from "./Seccion2"
 export function Seccion1 () {
     return (
         <>
-        <div className="article">
-            <article>
-                <img className="lautaro" src={lautaro} alt="" />
-            </article>
-            <article className="article1">
-                <h2>HOLAAA!!!</h2> 
-                <h2>SOY LAUTARO</h2>
+        <div className="section-container hero-section">
+            <article className="hero-content">
+                <h2>Hello!</h2> 
+                <h2>I'm <span className="text-gradient">Lautaro Frioni</span></h2>
                 <h3>FRONTEND DEVELOPER</h3>
-                <button className= "boton" type="button">DESCARGAR CV</button>
+                <a href="/cv.pdf" target="_blank" rel="noopener noreferrer" className="btn btn-primary">Download CV</a>
+            </article>
+            <article className="hero-image-container">
+                <img className="hero-image" src={lautaro} alt="Lautaro Frioni" />
             </article>
         </div>
         <Seccion2/>
