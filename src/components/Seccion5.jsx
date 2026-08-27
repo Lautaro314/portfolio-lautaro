@@ -4,6 +4,7 @@ import proyecto3 from '../assets/horseTrust.png'
 import proyecto4 from '../assets/gym.png'
 import proyecto5 from '../assets/cmsHOME.png'
 import proyecto6 from '../assets/coffeShop.png'
+import proyecto7 from '../assets/PhysalFlow.png'
 import { Seccion6 } from './Seccion6';
 
 export function Seccion5() {
@@ -103,6 +104,21 @@ export function Seccion5() {
                         </div>
                     </div>
 
+                    {/* Project 7 */}
+                    <div className="project-card">
+                        <img src={proyecto7} className="card-img-top" alt="PhysaFlow Report" />
+                        <div className="project-card-body">
+                            <h5 className="project-card-title">PhysaFlow Report</h5>
+                            <p className="project-card-text">A report application for visualizing and analyzing stranded capacity data.</p>
+                            <div className="project-actions">
+                                <a href="https://physaflow-report.vercel.app/reports/stranded-capacity-index" className="btn btn-primary" target="_blank" rel="noopener noreferrer">Visit</a>
+                                <a href="https://github.com/No-Country-simulation/S07-26-Team-30" target="_blank" rel="noopener noreferrer">
+                                    <img className="github-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" />
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                
                 </div>
             </div>
             <Seccion6 />

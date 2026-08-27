@@ -1,5 +1,7 @@
 import {Seccion4} from "./Seccion4"
-
+import tailwindIcon from '../assets/tailwindcss.svg'
+import chatgptIcon from '../assets/chatgpt.svg'
+import antigravityIcon from '../assets/antigravity.svg'
 
 export function Seccion3 () {
     return (
@@ -14,6 +16,10 @@ export function Seccion3 () {
                 <div className="skill-item glass-panel">
                     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original-wordmark.svg" alt="CSS3" />
                     <span>CSS3</span>
+                </div>
+                <div className="skill-item glass-panel">
+                    <img src={tailwindIcon} alt="Tailwind CSS" />
+                    <span>Tailwind CSS</span>
                 </div>
                 <div className="skill-item glass-panel">
                     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sass/sass-original.svg" alt="SASS" />
@@ -46,6 +52,14 @@ export function Seccion3 () {
                 <div className="skill-item glass-panel">
                     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/netlify/netlify-original.svg" alt="Netlify" />
                     <span>Netlify</span>
+                </div>
+                <div className="skill-item glass-panel">
+                    <img src={chatgptIcon} alt="ChatGPT" />
+                    <span>ChatGPT</span>
+                </div>
+                <div className="skill-item glass-panel">
+                    <img src={antigravityIcon} alt="Antigravity" />
+                    <span>Antigravity</span>
                 </div>
             </div>
         </div>
