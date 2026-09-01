@@ -9,7 +9,7 @@ export function Seccion1 () {
                 <h2>Hello!</h2> 
                 <h2>I'm <span className="text-gradient">Lautaro Frioni</span></h2>
                 <h3>FRONTEND DEVELOPER</h3>
-                <a href="/Curriculum Lautaro Frioni.pdf" target="_blank" rel="noopener noreferrer" className="btn btn-primary">Download CV</a>
+                <a href="/curriculum-lautaro-frioni.pdf" target="_blank" rel="noopener noreferrer" download="Curriculum_Lautaro_Frioni.pdf" className="btn btn-primary">Download CV</a>
             </article>
             <article className="hero-image-container">
                 <img className="hero-image" src={lautaro} alt="Lautaro Frioni" />
@@ -21,3 +21,4 @@ export function Seccion1 () {
 }
 
 export default Seccion1
+
